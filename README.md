@@ -12,11 +12,11 @@ Our goal is to make cafe management easier, organized, and user-friendly through
 - HTML
 
 ## Group Members
-1. Name: Muhammad Ali
+1. Name: Mishal Aslam
+   Roll Number: 26F-0723
+
+2. Name: Muhammad Ali
    Roll Number: 26F-0684
 
-2. Name: Muratza
+3. Name: Muratza
    Roll Number: 26F-0698
-
-3. Name: Mishal Aslam
-   Roll Number: 26F-0723
